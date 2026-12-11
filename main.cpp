@@ -13,6 +13,9 @@ void printMenu() {
 }
 
 double average(const int a[], int n){
+  if (n == 0){
+  return 0;  
+  }
   int sum = 0;
   for(int i = 0; i < n; ++ i) sum += a[i];
   return sum * 1.0 / n;
@@ -24,7 +27,7 @@ cout << "Grade average is: " << avg << "\n";
 
 int high(const int a[], int n) {
   // TODO: return the max. Seed from a[0].
-  int h = 0;
+  int h = a[0];
   for(int i = 0; i < n; ++ i){
   if (a[i] > h){
   h = a[i]; 
